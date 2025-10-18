@@ -1,0 +1,6 @@
+@AI_TEST_WITH_YOUUSEF_HostAddress = http://localhost:5211
+
+GET {{AI_TEST_WITH_YOUUSEF_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
